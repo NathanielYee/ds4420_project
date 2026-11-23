@@ -1,0 +1,7 @@
+data/raw/*.zip
+data/raw/2026_schedule.json
+data/raw/2026_boxscores/
+data/processed/*.json
+data/raw/mets_boxscores/
+data/raw/*_mets_schedule.json
+__pycache__/
