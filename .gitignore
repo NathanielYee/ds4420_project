@@ -6,3 +6,4 @@ data/raw/mets_boxscores/
 data/raw/*_mets_schedule.json
 __pycache__/
 .venv/
+report/figures_regenerated/
