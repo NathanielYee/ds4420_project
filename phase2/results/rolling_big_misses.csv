@@ -1,0 +1,5 @@
+Scope,Model,Share of games with 10+ runs,Share of squared error from those games,"RMSE, all games","RMSE, games under 10 runs","RMSE, games with 10+ runs"
+All teams,Baseline: training mean,0.0723,0.4259,3.1814,2.5027,7.7208
+All teams,Bayesian neg. binomial,0.0723,0.4189,3.1461,2.4899,7.5724
+Mets only,Baseline: training mean,0.0926,0.493,3.3697,2.5187,7.7757
+Mets only,Bayesian neg. binomial,0.0926,0.5077,3.371,2.4831,7.8932
