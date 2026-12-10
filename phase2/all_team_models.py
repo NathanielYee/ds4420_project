@@ -8,7 +8,7 @@ Acts on the Phase I conclusions:
   * check whether a more flexible model (gradient boosting) or a
     hierarchical Bayesian model helps once the inputs change.
 
-Same protocol as Phase I: fit on 2022-24, select on 2025, test once on 2026.
+Fit on 2022-24, select gradient boosting settings on 2025, test once on 2026.
 Every feature uses only games on earlier dates.
 
 Run from the repo root:  .venv/Scripts/python.exe phase2/all_team_models.py
